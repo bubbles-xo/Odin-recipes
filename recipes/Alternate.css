@@ -1,0 +1,67 @@
+body{
+    text-align: center;
+    padding: 300px;
+    font-family: "Gill Sans Extrabold", sans-serif;
+    background-color: #EFDECD;
+    background-position: center;
+    background-size: cover;
+}
+
+
+   
+.content{
+    border: solid;
+    border-color: brown;
+    padding: 40px;
+}
+
+.ingredients{
+
+    text-align: left;
+    
+
+}
+.ingredients h2{
+    text-align: center;
+    color: brown;
+    padding: 30px;
+}
+
+.ingredients ul {
+    list-style: square;
+}
+
+.ingredients strong{
+    color: brown;
+}
+
+
+.Steps{
+
+    text-align: left;
+    
+
+}
+.Steps h2{
+    text-align: center;
+    color: brown;
+    padding: 30px;
+}
+
+.Steps ul {
+    list-style: square;
+}
+
+.Steps strong{
+    color: brown;
+}
+
+a{
+    display:grid;
+    text-decoration: none;
+    color: peachpuff;
+    background-color: red;
+    padding: 10px;
+    font-weight: bold;
+    
+}

@@ -1,0 +1,35 @@
+body{
+    text-align: center;
+    border:  solid 19px;
+    border-color: brown;
+    padding: 20rem;
+    font-family: "Gill Sans Extrabold", sans-serif;
+    /* background-color: #EFDECD; */
+    background-image: url(images/background.jpg);
+    background-position: center;
+    background-size:100%;
+
+    
+}
+img{
+    height: max-content;
+}
+.Menu h1{
+    color: peachpuff;
+    background-color: red;
+    padding: 20px; 
+}
+
+.Menu li{
+    list-style:none;
+}
+
+a{
+    display:grid;
+    text-decoration: none;
+    color: peachpuff;
+    background-color: red;
+    padding: 10px;
+    font-weight: bold;
+    
+}
